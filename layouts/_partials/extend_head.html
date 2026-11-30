@@ -1,3 +1,13 @@
+{{- if .IsHome }}
+{{- with resources.Get "images/kandinsky-composition-8.jpg" }}
+{{- $bg := . | fingerprint }}
+<style>
+  body:has(.profile) {
+    --home-bg-image: url("{{ $bg.RelPermalink }}");
+  }
+</style>
+{{- end }}
+{{- end }}
 {{- if or .Params.math site.Params.math }}
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.21/dist/katex.min.css" crossorigin="anonymous">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.21/dist/katex.min.js" crossorigin="anonymous"></script>

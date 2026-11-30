@@ -1,4 +1,15 @@
 /* Keep the profile landing page deliberately quiet. */
+body:has(.profile) {
+  min-height: 100vh;
+  background-color: var(--code-bg);
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.78)),
+    var(--home-bg-image);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
 .profile .profile_inner h1 {
   letter-spacing: -0.035em;
 }
